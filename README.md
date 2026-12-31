@@ -96,3 +96,91 @@ S Sai Vignesh
 ## Project Category
 
 Machine Learning | Regression | House Price Prediction
+# Sentiment Analysis Using NLP
+
+## Project Overview
+
+This project implements a Natural Language Processing text classification system to identify positive and negative sentiments in movie reviews.
+
+The project uses the NLTK Movie Reviews dataset and applies text preprocessing, TF-IDF vectorization, and machine learning classification algorithms.
+
+## Objectives
+
+- Collect movie review records.
+- Clean and preprocess text.
+- Remove HTML tags and punctuation.
+- Perform stopword removal.
+- Apply lemmatization.
+- Convert text into numerical TF-IDF features.
+- Train Multinomial Naive Bayes.
+- Train Logistic Regression.
+- Evaluate model performance.
+- Predict sentiment from custom user input.
+
+## Technologies Used
+
+- Python
+- NLTK
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib
+- Seaborn
+
+## Dataset
+
+NLTK Movie Reviews Dataset.
+
+The dataset contains:
+- Positive movie reviews.
+- Negative movie reviews.
+
+## Machine Learning Algorithms
+
+1. Multinomial Naive Bayes
+2. Logistic Regression
+
+## Feature Extraction
+
+TF-IDF Vectorization with a maximum of 5000 features.
+
+## Evaluation Metrics
+
+- Accuracy
+- Precision
+- Recall
+- F1 Score
+- Confusion Matrix
+
+## Project Structure
+
+```text
+sentiment-analysis/
+├── main.py
+├── requirements.txt
+├── README.md
+├── outputs/
+└── models/
+```
+
+## How to Run
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+Execute:
+
+python main.py
+
+## Expected Outcome
+
+The system classifies customer or movie reviews into positive and negative sentiment categories and allows users to test custom review phrases.
+
+## Author
+
+S Sai Vignesh
+
+## Project Category
+
+Natural Language Processing | Machine Learning | Text Classification
